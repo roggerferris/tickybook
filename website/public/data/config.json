@@ -1,0 +1,23 @@
+{
+  "brandName": "TickyBook",
+  "tagline": "Your Journey, Our Priority",
+  "phoneDisplay": "+91 95396 01316",
+  "phoneDial": "+919539601316",
+  "whatsappNumber": "919539601316",
+  "email": "info@tickybook.com",
+  "website": "www.tickybook.com",
+  "locations": [
+    { "city": "Kochi", "region": "Kerala, India" },
+    { "city": "Calicut", "region": "Kerala, India" }
+  ],
+  "socials": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "stats": [
+    { "label": "Happy Travelers", "value": 500, "suffix": "+" },
+    { "label": "Destinations Covered", "value": 25, "suffix": "+" },
+    { "label": "Branches", "value": 2, "suffix": "" },
+    { "label": "Support", "value": 24, "suffix": "/7" }
+  ]
+}

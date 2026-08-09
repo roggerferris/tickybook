@@ -1,0 +1,72 @@
+[
+  {
+    "id": "kochi-dubai-oneway",
+    "active": true,
+    "featured": true,
+    "origin": "Kochi",
+    "originCode": "COK",
+    "destination": "Dubai",
+    "destinationCode": "DXB",
+    "tripType": "One-way",
+    "currency": "₹",
+    "price": 8999,
+    "validTill": "2026-08-31",
+    "note": "Taxes included, limited seats"
+  },
+  {
+    "id": "calicut-doha-oneway",
+    "active": true,
+    "featured": false,
+    "origin": "Calicut",
+    "originCode": "CCJ",
+    "destination": "Doha",
+    "destinationCode": "DOH",
+    "tripType": "One-way",
+    "currency": "₹",
+    "price": 9499,
+    "validTill": "2026-08-31",
+    "note": "Taxes included, limited seats"
+  },
+  {
+    "id": "calicut-abudhabi-oneway",
+    "active": true,
+    "featured": false,
+    "origin": "Calicut",
+    "originCode": "CCJ",
+    "destination": "Abu Dhabi",
+    "destinationCode": "AUH",
+    "tripType": "One-way",
+    "currency": "₹",
+    "price": 7999,
+    "validTill": "2026-08-31",
+    "note": "Taxes included, limited seats"
+  },
+  {
+    "id": "kochi-bangkok-roundtrip",
+    "active": true,
+    "featured": true,
+    "origin": "Kochi",
+    "originCode": "COK",
+    "destination": "Bangkok",
+    "destinationCode": "BKK",
+    "tripType": "Round-trip",
+    "currency": "₹",
+    "price": 21999,
+    "validTill": "2026-09-15",
+    "note": "Taxes included, subject to availability"
+  },
+  {
+    "id": "kochi-kualalumpur-roundtrip",
+    "active": true,
+    "featured": false,
+    "origin": "Kochi",
+    "originCode": "COK",
+    "destination": "Kuala Lumpur",
+    "destinationCode": "KUL",
+    "tripType": "Round-trip",
+    "currency": "₹",
+    "price": 24999,
+    "validTill": "2026-09-15",
+    "note": "Taxes included, subject to availability"
+  }
+]

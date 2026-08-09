@@ -1,0 +1,29 @@
+[
+  {
+    "id": "dubai-visa-30-60",
+    "active": true,
+    "title": "Dubai Visa Available",
+    "subtitle": "30 & 60 Day Tourist Visa — Fast, Reliable, Hassle-Free",
+    "image": "/assets/img/offers/dubai-visa-1.jpg",
+    "cta": "Apply Now",
+    "whatsappMessage": "Hi TickyBook, I'd like to apply for a Dubai Tourist Visa. Please share the details."
+  },
+  {
+    "id": "dubai-visa-journey",
+    "active": true,
+    "title": "Your Journey to Dubai",
+    "subtitle": "Simple process. Expert support. Secure & fast turnaround.",
+    "image": "/assets/img/offers/dubai-visa-2.jpg",
+    "cta": "Apply Now",
+    "whatsappMessage": "Hi TickyBook, I'd like more information about the Dubai Tourist Visa."
+  },
+  {
+    "id": "flight-deals",
+    "active": true,
+    "title": "Fly More. Spend Less.",
+    "subtitle": "Book flight tickets at the best market prices, in India or abroad.",
+    "image": "/assets/img/offers/flight-deals.jpg",
+    "cta": "Book Now",
+    "whatsappMessage": "Hi TickyBook, I'd like to book a flight ticket. Here are my travel dates and destination:"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "thailand-bangkok-pattaya",
+    "featured": true,
+    "country": "Thailand",
+    "title": "Bangkok & Pattaya",
+    "duration": "4 Nights / 5 Days",
+    "tagline": "LIVE PUBLISH TEST — floating markets and coral islands",
+    "image": "/assets/img/tours/thailand-bangkok-pattaya.jpg",
+    "gradient": [
+      "#7c3aed",
+      "#f5a623"
+    ],
+    "icon": "waves",
+    "highlights": [
+      "Pattaya floating market & Sanctuary of Truth",
+      "Coral Island speedboat cruise with lunch",
+      "Alcazar cabaret show",
+      "Nong Nooch Tropical Garden",
+      "Bangkok temple tour & gems gallery"
+    ],
+    "priceNote": "Enquire for best price"
+  },
+  {
+    "id": "vietnam-hanoi-danang",
+    "featured": true,
+    "country": "Vietnam",
+    "title": "Hanoi & Da Nang",
+    "duration": "5 Nights / 6 Days",
+    "tagline": "Ha Long Bay cruises, golden bridges and old-quarter charm",
+    "image": "/assets/img/tours/vietnam-hanoi-danang.jpg",
+    "gradient": [
+      "#0d9488",
+      "#22d3ee"
+    ],
+    "icon": "mountain",
+    "highlights": [
+      "Hanoi Old Quarter walking tour",
+      "Ha Long Bay cruise",
+      "Golden Bridge at Ba Na Hills",
+      "Da Nang beaches & Marble Mountains",
+      "Local street food trail"
+    ],
+    "priceNote": "Enquire for best price"
+  },
+  {
+    "id": "malaysia-kl-genting",
+    "featured": true,
+    "country": "Malaysia",
+    "title": "Kuala Lumpur & Genting",
+    "duration": "4 Days / 3 Nights",
+    "tagline": "Where cultures unite — twin towers to the highlands",
+    "image": "/assets/img/tours/malaysia-kl-genting.jpg",
+    "gradient": [
+      "#4338ca",
+      "#a855f7"
+    ],
+    "icon": "building-2",
+    "highlights": [
+      "Petronas Twin Towers night city tour",
+      "Batu Caves temple visit",
+      "Genting Highlands 2-way cable car",
+      "Putrajaya city tour",
+      "KL shopping & city highlights"
+    ],
+    "priceNote": "Enquire for best price"
+  }
+]
