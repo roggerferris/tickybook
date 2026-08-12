@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Menu, MessageCircle, X } from 'lucide-react'
+import { withBase } from '../lib/paths'
 
 const LINKS = [
   { label: 'Home', href: '#home' },
@@ -43,7 +44,7 @@ export default function Navbar({ config }) {
           }`}
         >
           <img
-            src="/assets/img/brand/logo.png"
+            src={withBase('/assets/img/brand/logo.png')}
             alt={config?.brandName || 'TickyBook'}
             className="h-9 w-auto transition-all duration-500 md:h-11"
           />

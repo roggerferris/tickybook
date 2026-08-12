@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { Check, ImagePlus, Loader2 } from 'lucide-react'
 import { apiUploadImage } from '../../lib/api'
+import { withBase } from '../../lib/paths'
 
 function extensionFor(file) {
   const fromName = file.name.split('.').pop()
@@ -54,7 +55,7 @@ export default function ImagePicker({
     }
   }
 
-  const displayImage = preview || currentImage
+  const displayImage = preview || withBase(currentImage)
 
   return (
     <div>

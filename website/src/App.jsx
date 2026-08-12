@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useEditableData } from './hooks/useEditableData'
 import { getToken, setToken as saveToken, clearToken } from './lib/session'
+import { withBase } from './lib/paths'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import StatsBar from './components/StatsBar'
@@ -17,10 +18,10 @@ import LoginModal from './components/admin/LoginModal'
 import AdminPanel from './components/admin/AdminPanel'
 
 function App() {
-  const [config, setConfig] = useEditableData('/data/config.json', null)
-  const [tours, setTours] = useEditableData('/data/tours.json', [])
-  const [offers, setOffers] = useEditableData('/data/offers.json', [])
-  const [fares, setFares] = useEditableData('/data/fares.json', [])
+  const [config, setConfig] = useEditableData(withBase('/data/config.json'), null)
+  const [tours, setTours] = useEditableData(withBase('/data/tours.json'), [])
+  const [offers, setOffers] = useEditableData(withBase('/data/offers.json'), [])
+  const [fares, setFares] = useEditableData(withBase('/data/fares.json'), [])
 
   const [token, setToken] = useState(() => getToken())
   const [loginOpen, setLoginOpen] = useState(false)

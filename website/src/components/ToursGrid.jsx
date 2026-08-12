@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { Check, Clock3 } from 'lucide-react'
 import { fallbackTourIcon, tourIconMap } from '../lib/icons'
+import { withBase } from '../lib/paths'
 
 const container = {
   hidden: {},
@@ -37,7 +38,7 @@ function TourCard({ tour, config }) {
       >
         {tour.image ? (
           <img
-            src={tour.image}
+            src={withBase(tour.image)}
             alt={tour.title}
             className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
           />

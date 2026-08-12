@@ -1,4 +1,5 @@
 import { Mail, MapPin, Phone } from 'lucide-react'
+import { withBase } from '../lib/paths'
 
 function InstagramIcon(props) {
   return (
@@ -38,7 +39,7 @@ export default function Footer({ config, onOwnerClick }) {
           <div>
             <span className="inline-flex items-center rounded-2xl bg-white/90 px-3.5 py-2 shadow-sm">
               <img
-                src="/assets/img/brand/logo.png"
+                src={withBase('/assets/img/brand/logo.png')}
                 alt={config?.brandName || 'TickyBook'}
                 className="h-10 w-auto"
               />

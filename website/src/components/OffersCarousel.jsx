@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { withBase } from '../lib/paths'
 
 const STAGE_MAX_WIDTH = 384
 const STAGE_MAX_HEIGHT = 480
@@ -36,7 +37,7 @@ export default function OffersCarousel({ offers, config }) {
           [offer.id]: img.naturalWidth / img.naturalHeight,
         }))
       }
-      img.src = offer.image
+      img.src = withBase(offer.image)
     })
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [offers])
@@ -96,7 +97,7 @@ export default function OffersCarousel({ offers, config }) {
             <AnimatePresence initial={false} custom={direction} mode="wait">
               <motion.img
                 key={offer.id}
-                src={offer.image}
+                src={withBase(offer.image)}
                 alt={offer.title}
                 custom={direction}
                 initial={{ opacity: 0, x: direction > 0 ? 60 : -60 }}
