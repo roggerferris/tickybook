@@ -1,7 +1,8 @@
 import { motion } from 'framer-motion'
 import { ArrowRight, ChevronDown, MessageCircle, Plane, Ticket } from 'lucide-react'
+import HeroOfferSpotlight from './HeroOfferSpotlight'
 
-export default function Hero({ config }) {
+export default function Hero({ config, offers }) {
   const waLink = config?.whatsappNumber
     ? `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(
         "Hi TickyBook, I'd like to plan a trip. Can you help?",
@@ -33,6 +34,8 @@ export default function Hero({ config }) {
       </motion.div>
 
       <div className="relative mx-auto grid max-w-6xl gap-10 px-5 pt-28 pb-20 md:px-8 md:pt-24">
+        <HeroOfferSpotlight offers={offers} />
+
         <motion.p
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}

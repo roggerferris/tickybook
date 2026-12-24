@@ -49,7 +49,7 @@ function App() {
     <div className="min-h-screen bg-[#fbfaff]">
       <Navbar config={config} />
       <main>
-        <Hero config={config} />
+        <Hero config={config} offers={offers} />
         <StatsBar stats={config?.stats} />
         <Services />
         <FaresSection fares={fares} config={config} />
